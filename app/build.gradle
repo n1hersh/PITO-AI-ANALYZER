@@ -1,0 +1,16 @@
+# PITO AI ANALYZER
+
+Android billiards vision analysis project.
+
+## Features
+- Live screen capture with user permission
+- Pool ball detection
+- Table and pocket detection
+- Ball coordinate tracking
+- Independent billiards physics simulator
+
+## Platform
+Android 15+
+
+## Device
+Infinix GT 30 Pro
